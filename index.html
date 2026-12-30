@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星桥成长 隐私政策</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 24px 18px 60px; color: #222; line-height: 1.8; }
+  h1 { font-size: 26px; color: #0E8F7E; }
+  h2 { font-size: 19px; margin-top: 32px; border-left: 4px solid #0E8F7E; padding-left: 10px; }
+  .meta { color: #888; font-size: 13px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+  th { background: #f2f8f7; }
+  .box { background: #f2f8f7; border-radius: 8px; padding: 12px 16px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>星桥成长 隐私政策</h1>
+<p class="meta">生效日期：2026 年 12 月 30 日 ｜ 适用版本：1.0.0 及以上 ｜ 开发者：星桥成长开发团队</p>
+
+<div class="box">
+<strong>核心承诺：</strong>「星桥成长」是一款面向家长的家庭行为观察与记录工具。
+所有记录数据<strong>仅保存在您的设备本地</strong>，我们没有服务器，不收集、不上传、不共享您的任何个人信息，
+不含广告、不含第三方统计 SDK、不追踪您或孩子。
+</div>
+
+<h2>一、我们处理哪些数据</h2>
+<table>
+<tr><th>数据</th><th>用途</th><th>存储位置</th><th>是否上传</th></tr>
+<tr><td>孩子昵称、年龄、备注（由家长自愿填写）</td><td>个性化记录与方案展示</td><td>设备本地</td><td>默认不上传*</td></tr>
+<tr><td>每日观察记录（症状评分、睡眠、运动、屏幕时间等）</td><td>趋势分析与干预方案生成</td><td>设备本地</td><td>默认不上传*</td></tr>
+<tr><td>实时事件记录</td><td>波动分析</td><td>设备本地</td><td>默认不上传*</td></tr>
+<tr><td>干预方案与完成打卡</td><td>方案管理</td><td>设备本地</td><td>不上传</td></tr>
+<tr><td>大模型接口配置（Base URL、API Key、模型名）</td><td>连接您选择的大模型服务</td><td>设备本地</td><td>仅发送至您配置的接口地址</td></tr>
+</table>
+<p>* 见下方「二、AI 建议功能的数据流向」。不开启 AI 功能时，任何数据都不会离开设备。</p>
+
+<h2>二、AI 建议功能的数据流向（重要）</h2>
+<p>AI 建议是<strong>可选功能</strong>，需要家长自行配置第三方大模型服务（OpenAI 兼容接口，如 DeepSeek、智谱、Kimi 等）的 API Key 后才会启用：</p>
+<ul>
+<li>启用后，生成方案时应用会将<strong>近期观察记录的汇总内容</strong>（症状评分、睡眠/运动数据、孩子昵称与年龄、家长填写的备注）通过 HTTPS 加密发送到<strong>您自己配置的接口地址</strong>。</li>
+<li>数据接收方是您选择的大模型服务商，其数据处理行为受该服务商隐私政策约束，请在配置前查阅。</li>
+<li>API Key 仅保存在您的设备上，仅用于向您配置的服务商鉴权，不会发送给任何其它方。</li>
+<li>我们不运营任何中转服务器，无法访问上述请求内容。</li>
+<li>关闭 AI 功能或不配置 API Key 时，应用使用内置规则引擎，全部计算在设备本地完成。</li>
+</ul>
+
+<h2>三、儿童隐私</h2>
+<p>本应用的目标用户是<strong>家长（成年人）</strong>，由家长代为记录孩子的日常表现：</p>
+<ul>
+<li>应用不面向儿童直接开放注册或社交功能，无账号体系，无儿童可交互的上传入口。</li>
+<li>孩子相关信息仅限家长自愿填写的昵称（可用化名）、年龄和行为观察记录，不收集真实姓名、身份证号、照片、位置、通讯录等敏感信息。</li>
+<li>建议家长使用化名记录，避免填写可识别儿童身份的信息。</li>
+<li>如启用了 AI 功能，请家长在知情前提下决定是否将上述记录发送至第三方大模型服务。</li>
+</ul>
+
+<h2>四、数据删除与导出</h2>
+<ul>
+<li>应用内「设置 → 数据管理」可一键清空全部本地数据。</li>
+<li>卸载应用即彻底删除全部本地数据（我们无法恢复，因为我们从未持有）。</li>
+</ul>
+
+<h2>五、权限与追踪</h2>
+<ul>
+<li>应用不申请相机、麦克风、位置、通讯录、相册等任何系统权限。</li>
+<li>不集成广告与统计 SDK，不使用 IDFA，不做跨应用/跨网站追踪（App Tracking Transparency 不适用）。</li>
+<li>网络访问仅用于：家长配置的大模型 API 调用（HTTPS）。</li>
+</ul>
+
+<h2>六、医疗免责声明</h2>
+<p>本应用不是医疗器械，评估维度参考公开量表简化设计，AI 与规则建议仅供家庭行为管理参考，
+<strong>不构成医学诊断、治疗或用药建议</strong>。孩子的诊断、用药与治疗方案请始终遵循执业医生的指导；
+如出现持续加重、自伤风险或其他紧急情况，请立即就医或拨打当地急救电话。</p>
+
+<h2>七、政策更新与联系我们</h2>
+<p>政策如有更新将在本页面发布并更新生效日期。如对本政策或数据处理有任何疑问、投诉或权利请求，请联系：</p>
+<p><strong>邮箱：<a href="mailto:29147780@qq.com">29147780@qq.com</a></strong></p>
+</body>
+</html>
